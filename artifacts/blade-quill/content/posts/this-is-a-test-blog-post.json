@@ -56,5 +56,18 @@
     "tutorials",
     ""
   ],
-  "showTableOfContents": true
+  "showTableOfContents": true,
+  "sections": [
+    {
+      "heading": "",
+      "leftImage": {
+        "src": "/images/Lheeloo-and-Luna_First-draft.jpg"
+      },
+      "rightImage": {
+        "src": "/images/A-quick-guide-to-Krita's-Blending-modes_Feb.-2023.jpg"
+      },
+      "style": "clean",
+      "_template": "imageSideBySide"
+    }
+  ]
 }
