@@ -30,9 +30,9 @@
         ]
       },
       "ctaPrimary": "Explore the Shop",
-      "ctaPrimaryLink": "/shop",
-      "ctaSecondary": "Free downloads",
-      "ctaSecondaryLink": "/downloads",
+      "ctaPrimaryLink": "",
+      "ctaSecondary": "",
+      "ctaSecondaryLink": "",
       "metaLine": "CREATOR OF LHEELOO & LUNA",
       "marqueeItems": [
         "Author",
