@@ -6,7 +6,20 @@
       {
         "children": [
           {
-            "text": "This video tutorial shows you how to quickly and easily add leaves to your illustration using a custom brush based on an existing brush preset. It's a simple customization technique!"
+            "text": "This "
+          },
+          {
+            "children": [
+              {
+                "text": "video tutorial"
+              }
+            ],
+            "type": "a",
+            "url": "https://youtu.be/uefBJTeHPhE",
+            "id": "zAGO3lWSiR"
+          },
+          {
+            "text": " shows you how to quickly and easily add leaves to your illustration using a custom brush based on an existing brush preset. It's a simple customization technique!"
           }
         ],
         "type": "p",
