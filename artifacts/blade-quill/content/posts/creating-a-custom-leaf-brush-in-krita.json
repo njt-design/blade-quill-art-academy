@@ -1,0 +1,41 @@
+{
+  "title": "Creating a Custom Leaf Brush in Krita",
+  "excerpt": {
+    "type": "root",
+    "children": [
+      {
+        "children": [
+          {
+            "text": "This video tutorial shows you how to quickly and easily add leaves to your illustration using a custom brush based on an existing brush preset. It's a simple customization technique!"
+          }
+        ],
+        "type": "p",
+        "id": "TrYrlF7YjW"
+      },
+      {
+        "type": "p",
+        "id": "iznA9KNZsT",
+        "children": [
+          {
+            "text": "After watching the video, experiment with different brush settings and create a variety of leaf brushes to see which ones work best for your illustration."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "id": "OCDLfP190p",
+        "children": [
+          {
+            "text": ""
+          }
+        ]
+      }
+    ]
+  },
+  "coverImage": "/images/PNG%20Images%20Only/How-to-Create-Your-Own-Leaf-Brush-in-Krita-_-Step-by-Step-Tutorial.png",
+  "tags": [
+    "Leaf brush",
+    "Customize a brush from a preset brush",
+    "Create your own brush in Krita"
+  ]
+}
