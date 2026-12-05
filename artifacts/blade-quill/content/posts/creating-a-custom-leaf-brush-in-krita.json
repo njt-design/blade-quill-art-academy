@@ -37,5 +37,38 @@
     "Leaf brush",
     "Customize a brush from a preset brush",
     "Create your own brush in Krita"
+  ],
+  "sections": [
+    {
+      "heading": "",
+      "body": {
+        "type": "root",
+        "children": [
+          {
+            "type": "p",
+            "children": [
+              {
+                "text": "Download "
+              },
+              {
+                "children": [
+                  {
+                    "text": "HERE"
+                  }
+                ],
+                "type": "a",
+                "url": "https://drive.google.com/file/d/1680uLSFRUzH8WYlDJaNNiB0xOV7-2sfr/view?usp=sharing",
+                "id": "u4CX9_z7JM"
+              },
+              {
+                "text": " your free step-by-step guide and follow along at your own pace."
+              }
+            ],
+            "id": "dnah8aMuqq"
+          }
+        ]
+      },
+      "_template": "text"
+    }
   ]
 }
